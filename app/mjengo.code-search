@@ -1,0 +1,16 @@
+# Query: mjengo
+# ContextLines: 1
+
+3 results - 1 file
+
+app/page.tsx:
+  412                  <a
+  413:                   href="mailto:lvlymishminik77@gmail.com"
+  414                    className="text-primary hover:underline"
+  415                  >
+  416:                   lvlymishminik77@gmail.com
+  417                  </a>
+
+  517                    <a
+  518:                     href="mailto:lvlymishminik77@gmail.com"
+  519                      className="hover:text-primary-foreground transition"

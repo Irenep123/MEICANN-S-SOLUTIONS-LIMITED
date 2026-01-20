@@ -1,0 +1,16 @@
+# Query: 485
+# ContextLines: 1
+
+3 results - 1 file
+
+app/page.tsx:
+  397                  <a
+  398:                   href="tel:+2540107703154"
+  399                    className="text-primary hover:underline"
+  400                  >
+  401:                   +254 0107703154
+  402                  </a>
+
+  509                    <a
+  510:                     href="tel:+2540107703154"
+  511                      className="hover:text-primary-foreground transition"
